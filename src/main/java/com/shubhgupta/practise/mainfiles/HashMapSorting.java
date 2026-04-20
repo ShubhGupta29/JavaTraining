@@ -13,9 +13,10 @@ public class HashMapSorting {
         map.put("Cherry", 2);
 
         List<Map.Entry<String, Integer>> entryList = new ArrayList<>(map.entrySet());
+        localPrint("entry list" + entryList);
         entryList.sort((o1, o2) -> o1.getValue().compareTo(o2.getValue()));
 
-        for(Map.Entry<String, Integer> e : entryList){
+        for (Map.Entry<String, Integer> e : entryList) {
             lineChange();
             localPrint(e.getKey() + " : " + e.getValue());
         }
